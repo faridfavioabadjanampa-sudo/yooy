@@ -1,0 +1,93 @@
+
+/* ESTILOS GENERALES */
+body {
+    padding: 15px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+
+/* ENCABEZADO */
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    flex-wrap: wrap;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+
+/* CATEGORÍAS */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    flex-wrap: wrap;
+    background-color: white;
+    border: 1px solid black;
+}
+
+/* SECCIONES */
+section {
+    padding: 15px;
+    background-color: white;
+    border: 1px solid black;
+}
+
+/* PRODUCTOS */
+section div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    flex-wrap: wrap;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+
+/* BOTONES */
+button {
+    padding: 15px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+
+/* FORMULARIOS */
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    flex-wrap: wrap;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    flex-wrap: wrap;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid black;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header,
+    nav,
+    section div,
+    form,
+    footer {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
